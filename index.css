@@ -1,0 +1,103 @@
+/* Google Fonts for premium typography */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom styling for container cards */
+.stCard {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    margin-bottom: 20px;
+}
+
+/* Metric styling */
+.metric-card {
+    background-color: #fafafa;
+    border: 1px solid #e0e0e0;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.metric-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #666666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
+
+/* Premium table headers and borders */
+.spss-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+    font-size: 14px;
+    text-align: left;
+    border: 1px solid #000000;
+}
+
+.spss-table th {
+    background-color: #f2f2f2;
+    color: #000000;
+    font-weight: 600;
+    padding: 10px;
+    border-bottom: 2px solid #000000;
+    border-top: 1px solid #000000;
+}
+
+.spss-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #dddddd;
+    color: #333333;
+}
+
+.spss-table tr:last-child td {
+    border-bottom: 1px solid #000000;
+}
+
+/* Heading stylings */
+.section-header {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 6px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.subsection-header {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* Strictly grayscale info messages */
+.info-box {
+    background-color: #f9f9f9;
+    border-left: 4px solid #333333;
+    padding: 12px 16px;
+    margin: 15px 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.info-text {
+    font-size: 14px;
+    color: #333333;
+}
